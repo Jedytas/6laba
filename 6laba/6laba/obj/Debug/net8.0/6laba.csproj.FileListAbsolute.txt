@@ -1,0 +1,14 @@
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\bin\Debug\net8.0\6laba.exe
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\bin\Debug\net8.0\6laba.deps.json
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\bin\Debug\net8.0\6laba.runtimeconfig.json
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\bin\Debug\net8.0\6laba.dll
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\bin\Debug\net8.0\6laba.pdb
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\6laba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\6laba.AssemblyInfoInputs.cache
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\6laba.AssemblyInfo.cs
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\6laba.csproj.CoreCompileInputs.cache
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\6laba.dll
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\refint\6laba.dll
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\6laba.pdb
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\6laba.genruntimeconfig.cache
+C:\Users\Бездарь\Desktop\4 курс\миков мл\6lab\6laba\6laba\obj\Debug\net8.0\ref\6laba.dll
